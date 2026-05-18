@@ -1,0 +1,5 @@
+fastapi
+python-telegram-bot==20.8
+httpx
+pydantic
+uvicorn
